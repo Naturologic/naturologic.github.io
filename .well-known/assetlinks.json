@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "fr.naturologic.suivilogic",
+        "sha256_cert_fingerprints": ["CD:38:FB:96:70:32:F6:8A:7F:12:6C:A2:25:6F:A9:B4:EB:75:74:2C:D4:29:3C:64:27:BF:D2:0A:5A:78:AB:69"]
+      }
+    }]
