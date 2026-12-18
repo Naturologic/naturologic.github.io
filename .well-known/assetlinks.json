@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "fr.naturologic.suivilogic",
-        "sha256_cert_fingerprints": ["CD:38:FB:96:70:32:F6:8A:7F:12:6C:A2:25:6F:A9:B4:EB:75:74:2C:D4:29:3C:64:27:BF:D2:0A:5A:78:AB:69"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "fr.naturologic.suivilogic",
+    "sha256_cert_fingerprints": [
+      "FD:F8:EC:41:CE:9E:7A:CD:E1:AC:2F:44:AC:50:4E:EC:DF:3A:6C:18:77:E4:94:7E:D0:3C:53:49:B5:7C:D3:F7",
+      "CD:38:FB:96:70:32:F6:8A:7F:12:6C:A2:25:6F:A9:B4:EB:75:74:2C:D4:29:3C:64:27:BF:D2:0A:5A:78:AB:69"
+    ]
+  }
+}]
